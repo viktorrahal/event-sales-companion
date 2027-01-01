@@ -1,0 +1,60 @@
+/* Mobile selling surfaces */
+body,button,.task span,.info,.bar>*{overflow-wrap:anywhere}
+button,select,.bar>*,.actions>*,.liveRow .info,.task span{min-width:0}
+button,summary,a[download]{min-width:44px;min-height:44px}
+a[download]{display:inline-flex;align-items:center;color:var(--teal);font-weight:600}
+.livebuttons{grid-template-columns:1fr 1.15fr}
+.workspace .bar{margin:0}
+.workspace .lookup{margin-top:4px}
+.workspace .current{margin-bottom:0}
+.workspace section>small:first-child{margin-top:12px}
+h1,.workspace h1{font-size:25px;line-height:1.2}
+.liveRow .info small{padding:0}
+.liveRow .info{display:grid;gap:2px}
+.liveRow button[aria-pressed]:focus-visible{outline:2px solid teal}
+.pair{display:grid;align-items:center;grid-template-columns:max-content auto;justify-items:start;gap:4px 10px;margin:6px 0;font-size:13px;font-weight:600}
+.radar .pair .tag{margin:0}
+.s3{background:#edf1f6;color:#485867}
+.templates summary,#filters summary,dialog summary{font-size:15px}
+#filters select{width:100%;border:1px solid #bacbc9;border-radius:8px;background:white;padding:8px;min-height:44px;margin:4px 0 10px;font-size:16px}
+#filters .panel{padding:0 12px}
+#feedback:not(:empty){padding:10px;background:#e2f4ee;border-radius:8px}
+dialog{overscroll-behavior:contain}
+dialog form>.primary{position:sticky;bottom:0;box-shadow:0 0 0 6px white;z-index:2}
+dialog form{padding-bottom:4px}
+dialog details{overflow:visible}
+dialog #referral{border:none}
+dialog textarea,dialog input{scroll-margin-block:65px}
+dialog .bar h2{margin:0}
+dialog fieldset{margin:6px 0 10px;border:none;padding:0;min-width:0}
+legend{font-size:14px;font-weight:650;padding:0}
+.tiles.choices{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:5px;margin:5px 0}
+.tiles.choices label{display:grid;place-items:center;line-height:1.15;padding:5px;font-size:14px;text-align:center;min-height:45px}
+.tiles label:has(:checked){background:#d6f3eb;border-color:#087764;color:#005445}
+.interests{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.interests button{flex:auto;width:auto}
+.todo{padding:14px;border-bottom:1px solid var(--line)}
+.todo p{font-size:16px;font-weight:550;margin:8px 0 4px}
+.todo .actions{margin:6px 0 0;justify-content:space-between;gap:6px}
+.todo .actions button{font-size:14px}
+.trend{display:grid;grid-template-columns:minmax(0,1fr) 35% 36px;gap:10px;align-items:center;padding:6px 0}
+.trend meter{width:100%}
+.taskgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.todo:nth-child(odd){border-right:1px solid var(--line)}
+#rules button{margin:10px 0}
+[hidden]{display:none!important}
+@media(max-width:760px){
+.taskgrid{grid-template-columns:100%}
+.current>div{min-height:40px}
+.workspace .current{margin-top:6px}
+.current small{font-size:13px}
+.workspace .bar h1{font-size:23px}
+.livebuttons button{padding:2px 6px}
+.livebuttons button .icon{flex-shrink:0;width:18px}
+.workspace section>small:first-child{margin-top:0}
+.todo .actions{gap:4px}
+.todo .outline{padding-inline:7px}
+dialog{max-height:96dvh}
+}
+
+.bar>button,.actions>button{min-width:44px}

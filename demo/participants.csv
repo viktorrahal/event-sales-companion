@@ -1,0 +1,4 @@
+Dataset,Company,Contact name,Job title,Industry,Website,Country,Email,Phone,LinkedIn URL,Booth number,Participant type,Attendance status,Information source,Commercial signals,Notes
+Demo,Juniper Demo,Åsa Lind,Head of E-commerce,Retail,juniper.example,Sweden,asa@juniper.example,,,,Visitor,Registered,Participant list,International expansion,"Check languages, timing and approval"
+Demo,Juniper Demo,Ola Sjö,Events Assistant,Retail,juniper.example,Sweden,ola@juniper.example,,,,Speaker,Registered,Participant list,International expansion,
+Demo,,Liv,,,,,,,,,Visitor,Unknown,Participant list,,

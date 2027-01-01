@@ -1,0 +1,70 @@
+/* Focused contact actions and the workspace editor */
+.actionView,.settings16{max-width:680px;margin:0 auto}
+.actionView .heading{margin-bottom:3px}
+.actionView .heading+div{margin-bottom:8px}
+.tiles16{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.tiles16 button{min-height:54px;line-height:1.2;padding:6px 9px;justify-content:start;font-size:14px}
+.tiles16 .icon,.speech .icon{flex-shrink:0;width:18px}
+.actionView .panel h2,.settings16 h2{margin:0}
+.meetingBox,.actionView details.panel{margin-top:10px}
+.meetingBox .actions{margin:5px 0 0}
+.settings16>details>summary{display:flex;align-items:center;gap:12px;min-height:56px;font-size:16px}
+.settings16>details>summary .icon{color:var(--teal);flex-shrink:0}
+.settings16>details>summary:after{content:"+";margin-left:auto;color:var(--teal);font-size:20px}
+.settings16>details[open]>summary:after{content:"−"}
+.settings16 #rules{border:none;box-shadow:none;padding:0}
+.asset{border-top:1px solid var(--line);padding:10px 0 2px}
+.asset b{font-size:16px}
+.asset .bar small{flex:1}
+.asset small{margin-top:3px}
+.asset [data-do^=deleteResource]{color:#973925}
+.demoNote{background:#e3f3f0;color:#09594e;border-radius:8px;padding:8px 10px;font-weight:600;font-size:14px}
+.mailButtons{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.mailButtons button{flex:auto}
+#instant input,#instant textarea,#instant select{margin:3px 0 8px}
+#instant textarea[name=message]{min-height:225px}
+#instant details summary{font-size:14px}
+#instant .fields{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+#instant .fields select{font-size:15px}
+#instant button,.speech button,#voiceInfo button{width:auto}
+#voiceInfo select{width:auto;margin:0}
+.speech button{font-size:14px}
+.speech{gap:4px;flex-wrap:wrap}
+dialog form.smart .captureco{margin:0 0 8px}
+dialog form.smart textarea[name=obs]{height:120px;line-height:1.35;margin-bottom:2px}
+.smart #suggestNote{margin:8px 0 4px;background:#e5f6ef;color:#075d50;border-color:#94cbbd;font-size:15px}
+.smart #reviewSave{margin:6px 0 10px}
+.smart .localHint{scroll-margin:10px;color:#425969}
+.smart .extracted{padding:6px 8px;border-left:4px solid var(--teal);background:#effaf7;border-radius:6px}
+.smart .extracted .tiles label:not(:has(:checked)){background:white}
+.smart legend{font-size:14px}
+.smart #suggestFeedback:not(:empty){font-weight:600;color:#09594e;padding:8px 0}
+.smart #suggestFeedback:not(:empty):before{content:"✓ ";color:var(--teal)}
+.smart .extracted legend{background:#effaf7;padding:2px 6px}
+.aiBox select{width:100%;display:block;min-height:44px;background:white;border:1px solid #bacbc9;border-radius:8px;margin:4px 0 10px;padding:6px;font-size:16px}
+.aiBox>small+label{margin-top:12px}
+.aiBox .actions{margin:8px 0}
+.aiBox #promptText{line-height:1.4;margin-bottom:8px}
+.aiBox a.link{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.aiBox #aiFeedback{margin-bottom:10px;color:#006658}
+#library{scroll-margin-top:100px}
+#mailStatus{color:#8e4214}
+.actionView .ask,.briefmain .ask{margin-left:auto}
+@media(max-width:760px){
+.actionView h1{font-size:23px}
+.actionView .panel{padding:12px}
+.settings16{padding:6px 12px}
+.aiBox{padding-top:14px}
+.tiles16 button{padding:6px 8px;gap:6px}
+.smart .speech{flex-wrap:wrap}
+}
+#assistantSettings select{display:block;width:100%;min-height:44px;background:white;border-radius:8px;padding:8px;font-size:16px;margin:6px 0 12px;border:1px solid #bacbc9}
+.nextSummary{padding:7px 10px;margin-top:6px;border-radius:8px;background:#e1f4ee}
+.nextSummary small{color:#11584c;font-size:14px}
+#reviewSummary button{margin-top:8px}
+.tiles16 button{hyphens:manual}
+#voiceStatus:not(:empty){padding:4px 0}
+.smart .localHint{scroll-margin:20px}
+.smart #reviewSummary{scroll-margin-bottom:70px}
+dialog form.smart .speech{justify-content:space-between}
+.asset{border-left:0;padding-left:4px}

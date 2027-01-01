@@ -1,0 +1,10 @@
+.tour{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:48px;padding:2px clamp(8px,2.4vw,36px);background:#102b40;color:white;font-size:14px;position:sticky;top:0;z-index:6}
+.tour a,.tour button{color:#8bf4d8;display:inline-flex;min-height:44px;align-items:center;text-decoration:none;font-weight:650}
+.tour a:hover,.tour button:hover{color:white;text-decoration:underline}
+.tour span{text-align:center}
+aside{top:48px}
+header.compact{top:48px}
+html{scroll-padding-top:146px}
+:focus-visible{outline:3px solid #d88a19;outline-offset:2px}
+@media(max-width:470px){.tour{font-size:13px}.tour span{max-width:126px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

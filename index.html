@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Sales Companion | Viktor Rahal</title>
+<meta name="description" content="An independent mobile sales prototype exploring how sales professionals can identify relevant prospects, capture conversations and build lasting business relationships across events.">
+<meta name="author" content="Viktor Rahal">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Event Sales Companion | Viktor Rahal">
+<meta property="og:description" content="An independent mobile sales prototype exploring how sales professionals can identify relevant prospects, capture conversations and build lasting business relationships across events.">
+<meta property="og:image" content="https://viktorrahal.github.io/event-sales-companion/assets/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Event Sales Companion by Viktor Rahal. The Live Event screen against the London skyline.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Event Sales Companion | Viktor Rahal">
+<meta name="twitter:description" content="An independent mobile sales prototype exploring how sales professionals can identify relevant prospects, capture conversations and build lasting business relationships across events.">
+<meta name="twitter:image" content="https://viktorrahal.github.io/event-sales-companion/assets/images/share.png">
+<meta name="twitter:image:alt" content="Event Sales Companion by Viktor Rahal. The Live Event screen against the London skyline.">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+<link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/showcase.css">
+<script defer src="js/showcase.js"></script>
+<script defer src="js/player.js"></script>
+<meta property="og:url" content="https://viktorrahal.github.io/event-sales-companion/">
+<link rel="canonical" href="https://viktorrahal.github.io/event-sales-companion/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap navline">
+<a class="brand" href="#overview"><img src="assets/images/mark.svg" alt="" width="34" height="34">Event Sales Companion</a>
+<button id="menu" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false"><i data-icon="menu"></i></button>
+<nav aria-label="Main" id="nav">
+<a href="#overview" aria-current="location">Overview</a><a href="#business-value">Business Value</a><a href="#capabilities">Capabilities</a><a href="#interactive-demo">Interactive Demo</a>
+<a href="demo/index.html" class="btn primary compactLaunch" target="_blank" rel="noopener">Explore prototype <i data-icon="external"></i></a></nav>
+<a class="btn primary topLaunch" href="demo/index.html" target="_blank" rel="noopener">Explore prototype <i data-icon="external"></i></a>
+</div></header>
+<main id="main">
+<section class="hero" id="overview">
+<div class="wrap heroInner">
+<div class="intro">
+<p class="byline">An independent project by <strong>Viktor Rahal</strong></p>
+<p class="status"><span></span>Working prototype <b>·</b> Fictional demo data</p>
+<h1>Event Sales<br><em>Companion</em></h1>
+<p class="message">From a brief conversation to a lasting business relationship.</p>
+<p class="lead">A mobile sales companion that helps professionals identify relevant prospects, capture meaningful conversations and turn event contacts into structured follow-up opportunities.</p>
+<div class="heroActions"><a class="btn primary" href="#film" data-time="0"><i data-icon="play"></i>Watch the film <span>· 2:55</span></a>
+<a class="btn outline" href="demo/index.html" target="_blank" rel="noopener">Explore interactive prototype <i data-icon="external"></i></a></div>
+</div>
+<div class="visual">
+<img class="sky" src="assets/images/london-skyline.svg" alt="">
+<svg class="flight" viewBox="0 0 280 211" aria-hidden="true"><path d="M2 194C167 178 165 83 105 93C41 103 111 203 226 39" stroke="currentColor" stroke-width="2.1" stroke-dasharray="6 7" fill="none"/><g transform="translate(192 14) rotate(-8)"><path d="M0 16L79 0 47 64 34 36 14 46 20 29Z" fill="#087f7a"/><path d="M20 29L79 0 34 36 14 46" fill="#46b9a2"/><path d="M14 46L34 36 24 31Z" fill="#143a4f"/></g></svg>
+<div class="phone"><div class="glass"><div class="system" aria-hidden="true"><strong>9:41</strong><span></span><i data-icon="signal"></i></div><img src="assets/screenshots/live.webp" width="390" height="844" fetchpriority="high" alt="Live Event at London Commerce Forum, showing company lookup, Quick Capture and Maya Ellis as the next conversation."></div></div>
+</div>
+</div></section>
+<section class="film dark" id="film"><div class="wrap filmInner">
+<div class="filmCopy"><div class="kicker">Product film</div><h2>Walk the exhibition floor.</h2>
+<p>Follow a salesperson from a first introduction in London to the next conversation in Manchester.</p>
+<div id="chapters" aria-label="Jump to a chapter">
+<button data-time="27"><span>00:27</span>Find a relevant contact <i data-icon="play"></i></button>
+<button data-time="72"><span>01:12</span>Capture the conversation <i data-icon="play"></i></button>
+<button data-time="110"><span>01:50</span>Reconnect at the next event <i data-icon="play"></i></button>
+</div></div>
+<div class="media">
+<div class="player" id="player">
+<video id="video" playsinline preload="none" poster="assets/images/poster.webp" tabindex="0" aria-label="Product overview, with English captions" aria-describedby="videoHelp"></video>
+<button id="start" aria-label="Play product film"><i data-icon="play"></i></button>
+<div class="controls" hidden>
+<button id="toggle" aria-label="Pause"><i data-icon="pause"></i></button>
+<input type="range" min="0" max="175" value="0" step=".1" aria-label="Film position" id="position">
+<output id="clock">0:00 / 2:55</output>
+<button id="mute" aria-label="Mute"><i data-icon="volume"></i></button>
+<input type="range" min="0" max="1" value="1" step=".05" aria-label="Volume" id="volume">
+<button id="expand" aria-label="Enter fullscreen"><i data-icon="full"></i></button></div>
+<div id="finished" hidden><button class="btn" data-time="0"><i data-icon="replay"></i>Replay film</button><a href="#capabilities">Explore the capabilities <i data-icon="down"></i></a><a href="demo/index.html" target="_blank" rel="noopener">Try the interactive prototype <i data-icon="external"></i></a></div>
+</div>
+<div class="filmMeta"><span><i data-icon="cc"></i> English captions included</span><a href="assets/video/overview.vtt" download>Download captions <i data-icon="download"></i></a></div>
+<p class="sr" id="videoHelp">Use Space to play or pause, arrow keys to seek, M to mute and F for fullscreen. English captions are part of the picture.</p>
+<div role="status" id="filmStatus"></div>
+</div>
+</div></section>
+<section class="block business" id="business-value"><div class="wrap">
+<div class="split"><div><div class="kicker">Business value</div><h2>What happens after<br>the conversation?</h2></div>
+<p class="lead">At a busy trade fair, who is worth approaching? Afterwards, a name in a phone and a note on a business card rarely tell you what mattered, what you promised or which events led to a real opportunity.</p></div>
+<figure class="thread" aria-label="How separate details become one customer relationship">
+<div class="scraps"><span><i data-icon="badge"></i>Maya Ellis</span><span><i data-icon="note"></i>Approval delays</span><span><i data-icon="calendar"></i>Next Tuesday</span></div>
+<svg viewBox="0 0 200 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20C90 20 80 70 160 70H200M0 70H170M0 120C90 120 80 70 160 70"/></svg>
+<div class="account"><i data-icon="mountain"></i><div><strong>Northstar Outdoor</strong><small>One relationship across events</small></div></div>
+<div class="threadLine"></div>
+<div class="next"><i data-icon="check"></i><div><strong>Follow up with Maya</strong><small>Discuss a faster approval process</small></div></div>
+</figure>
+<div class="compare">
+<article><div class="kicker">Operational value</div><h3>Decide what to do next.</h3>
+<ul><li>Match companies and roles to your target profile before you approach a stand.</li><li>Exchange contact details, then type or dictate a summary while the conversation is fresh.</li><li>Prepare a personal message, choose relevant material and set a reminder.</li></ul></article>
+<article><div class="kicker">Strategic value</div><h3>Decide where to invest your time.</h3>
+<ul><li>Build a reusable contact database with a history that travels across events.</li><li>Spot recurring needs and prioritise relationships that could develop into opportunities.</li><li>Compare event outcomes and distinguish new opportunities from repeat conversations.</li></ul></article>
+</div></div></section>
+<section class="block features" id="capabilities"><div class="wrap">
+<div class="kicker">Capabilities</div><h2>Explore the companion.</h2>
+<div class="featureLayout">
+<div class="picker" role="tablist" aria-label="Capabilities" aria-orientation="vertical"></div>
+<label class="mobileSelect">Choose a capability<select id="choose"></select></label>
+<div class="featureView" id="feature" role="tabpanel">
+<button class="device" aria-label="Enlarge application screenshot" aria-haspopup="dialog"><span class="phone"><span class="glass"><img id="screen" width="390" height="844" loading="lazy" src="assets/screenshots/found.webp" alt=""></span></span><span class="magnify"><i data-icon="full"></i></span></button>
+<div class="featureText"><div id="featureBody" aria-live="polite"></div><div class="pager"><button data-step="-1" aria-label="Previous capability"><i data-icon="prev"></i></button><span id="featureCount"></span><button data-step="1" aria-label="Next capability"><i data-icon="next"></i></button></div></div>
+</div></div></div></section>
+<section class="block dark journey" id="journey"><div class="wrap">
+<div class="kicker">Fictional scenario · Northstar Outdoor</div><h2>Two events. One developing relationship.</h2>
+<p class="journeyHint">Explore the five stages of the customer relationship.</p>
+<div class="timeline" role="tablist" aria-label="Customer journey"></div>
+<div class="stage" role="tabpanel" id="story"><div class="scene"><img loading="lazy" alt="" id="scene" src="assets/images/london.webp"></div>
+<div class="storyText"><div id="storyBody" aria-live="polite"></div><div class="pager"><button data-move="-1" aria-label="Previous stage"><i data-icon="prev"></i>Previous</button><span id="progress"></span><button data-move="1" id="nextStage"></button></div></div>
+</div></div></section>
+<section class="block flexibility"><div class="wrap split">
+<div><div class="kicker">Flexibility</div><h2>Designed around the way sales professionals work.</h2></div>
+<div class="tools">
+<details open><summary><i data-icon="layers"></i>Configurable industry profiles</summary><p>Change target companies, roles and discovery questions to suit your market. Switch from retail product information to IT service operations, or define your own profile.</p></details>
+<details><summary><i data-icon="offline"></i>Offline core functionality</summary><p>Once the app is loaded, you can search your event list, capture notes and plan follow-ups without a connection. Keep the demo tab open to retain your changes. Dictation depends on browser and device support. Your browser may send speech to its provider.</p></details>
+<details><summary><i data-icon="download"></i>CSV import and export</summary><p>Import participant and exhibitor lists for an event. Export selected records as CSV for review or manual import into your sales system.</p></details>
+<details><summary><i data-icon="spark"></i>Optional AI assistance</summary><p>Choose the context to include, review the prompt and manually copy or share it with ChatGPT, Dot, Claude, Gemini or Microsoft Copilot. There is no direct API integration or endorsement. The core app works without an AI assistant.</p></details>
+</div></div></section>
+<section id="interactive-demo"><div class="wrap launch">
+<div><div class="kicker">Interactive demo</div><h2>Experience the prototype.</h2>
+<p class="lead">Explore a fictional trade fair scenario and see how a brief conversation can develop into a structured commercial opportunity.</p>
+<a class="btn primary" href="demo/index.html" target="_blank" rel="noopener">Launch interactive demo <i data-icon="external"></i></a>
+<small>Opens in a new tab · No registration or installation</small></div>
+<img loading="lazy" src="assets/images/london-skyline.svg" alt="">
+</div></section>
+</main>
+<dialog id="zoom" aria-label="Application screenshot"><button aria-label="Close preview" autofocus><i data-icon="close"></i></button><img id="zoomScreen" alt=""></dialog>
+<footer class="dark"><div class="wrap"><div><strong>Independent product concept and prototype by Viktor Rahal.</strong><p>Exploring how technology and AI can improve B2B sales, customer engagement and commercial decision-making.</p></div>
+<a id="profile" hidden target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1M6.5 5a1.6 1.6 0 1 0 .01 3.2A1.6 1.6 0 0 0 6.5 5M5 10v9h3v-9Zm5 0v9h3v-4.9c0-2.6 3.2-2.8 3.2 0V19h3v-5.8c0-4-4.2-4.7-6.2-2.1V10Z" fill-rule="evenodd"/></svg>Connect with Viktor on LinkedIn</a><a href="#overview" aria-label="Back to overview"><i data-icon="up"></i></a></div></footer>
+</body></html>
